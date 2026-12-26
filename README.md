@@ -15,4 +15,4 @@ This repository provides a .reg file that modifies the Windows Registry to hide 
 <sub>Sometimes it also takes effect without restarting or signing out<sub>
 
 ## How to Undo
-Change the 'NoStartMenuMorePrograms' value from 1 to 0 or delete the 'NoStartMenuMorePrograms' key entirely
+Change the 'NoStartMenuMorePrograms' value from 3 to 0 or delete the 'NoStartMenuMorePrograms' key entirely
